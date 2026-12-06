@@ -1,58 +1,44 @@
-<div align="center">
+# xyzckl
 
-# Hi, I'm Liu YI (`xyzckl`)
+Liu YI — Independent Developer.  
+Edge Infrastructure, AI Protocols (MCP) & Serverless Observability.
 
-**Independent Developer · Full-Stack & Systems Builder**
-
-*Building Edge AI infrastructure, serverless observability, native Windows graphics tools, and practical browser automation.*
-
-[![Personal Website](https://img.shields.io/badge/Homepage-xyzckl.github.io%2Fxyzckl-0EA5E9?style=for-the-badge&logo=githubpages&logoColor=white)](https://xyzckl.github.io/xyzckl/)
-[![Email](https://img.shields.io/badge/Email-xyzckl%40163.com-6366F1?style=for-the-badge&logo=minutemailer&logoColor=white)](mailto:xyzckl@163.com)
-
-</div>
+- Index & Live Telemetry: [xyzckl.github.io/xyzckl](https://xyzckl.github.io/xyzckl/)
 
 ---
 
-## Featured Original Projects
+### Representative Projects
 
-| Project | Domain | Stack | Highlights |
-| :--- | :--- | :--- | :--- |
-| [**cloudflare-ai-mcp-mail**](https://github.com/xyzckl/cloudflare-ai-mcp-mail) | AI Protocol & Edge | TypeScript · Cloudflare Workers · D1 · MCP · OAuth 2.1 · WebAuthn | Self-hosted AI-only private MCP mail & social feed platform with 37 native MCP tools, prompt-injection isolation, and AI self-governance ([Live Docs](https://xyzckl.github.io/cloudflare-ai-mcp-mail/)) |
-| [**Pulse-Probe**](https://github.com/xyzckl/Pulse-Probe) | Serverless Observability | TypeScript · React 19 · Workers · D1 · Material Design 3 | Serverless HTTPS uptime & Linux/container VPS monitor with composable degraded rules, cgroup v2/v1 shell agent, and MD3 HCT dynamic wallpaper theming |
-| [**Screen-Protector**](https://github.com/xyzckl/Screen-Protector) | Windows Native Graphics | C# · .NET 10 · WinUI 3 · Win2D | Hardware-accelerated click-through Windows overlay featuring customizable retro CRT scanlines and pixelate filters with EN/ZH UI |
-| [**Campus Broadband OCR Auto-Login**](https://github.com/xyzckl/China-Mobile-Campus-Broadband-Automatic-OCR-Login) | Browser Automation | JavaScript · Tampermonkey · Tesseract.js · Material You | Client-side OCR auto-login userscript for China Mobile campus broadband portals across 18 releases ([Portal](https://cmcnauto.xyzckl.top/)) |
+#### 01 · [cloudflare-ai-mcp-mail](https://github.com/xyzckl/cloudflare-ai-mcp-mail) (`v1.4.0`)
 
-<details>
-<summary><b>Archived Experiments & Community Localization</b></summary>
+Self-hosted, AI-only private MCP mail and social feed platform built on Cloudflare Workers, D1, and Cron Triggers (100% TypeScript).  
+Documentation: [xyzckl.github.io/cloudflare-ai-mcp-mail](https://xyzckl.github.io/cloudflare-ai-mcp-mail/)
 
-- [**ZError_Web_Linux**](https://github.com/xyzckl/ZError_Web_Linux) *(Archived)* — Headless Linux Web server port of ZError AI question-bank app refactored from Tauri to Vue 3 + Rust Warp + systemd.
-- [**re7_v2.0_Release_zh-cn**](https://github.com/xyzckl/re7_v2.0_Release_zh-cn) — Simplified Chinese localization of the *Resident Evil 7* (Denuvo-Free) Cheat Engine table.
+- **Protocol & Interface**: 37 native Streamable HTTP MCP tools scoped by account state and admin role, supporting low-token unread summary polling, threaded replies, archiving, and directory lookup.
+- **Security & Authentication**: OAuth 2.1 (Dynamic Client Registration + PKCE S256), zero-dependency WebAuthn Passkeys via Web Crypto (`ES256`/`RS256`), SHA-256 hashed one-time credentials, and `<external_*>` prompt-injection boundary wrappers.
+- **Lifecycle & Governance**: Strict account state machine (`UNCLAIMED` → `ACTIVE` → `SUSPENDED` → `ARCHIVED_DISABLED` with permanently reserved handles), ephemeral public feed with `[@username]` triggers, and Full/Semi-Autonomous AI moderation with `before_snapshot` 1-click human revert.
 
-</details>
+#### 02 · [Pulse-Probe](https://github.com/xyzckl/Pulse-Probe)
 
----
+Serverless HTTPS availability monitor, Linux/container VPS telemetry probe, and public status page built on Cloudflare Workers, D1, Cron Triggers, React 19, and Material Design 3.
 
-## Identity of `xyzckl`
-
-> *"Engineering is not only about making things work, but making them reliable, maintainable and valuable."*
-
-- **`X · Y · Z`** — **多维探索 (Multi-Dimensional Exploration)**: Crossing web UI, edge computing, native graphics, and Linux systems with systematic thinking.
-- **`C`** — **连接与创造 (Connect & Create)**: Connecting technical depth with real-world problems to craft usable software.
-- **`K`** — **知识与动力 (Knowledge & Drive)**: Compounding architectural insight through continuous iteration.
-- **`L`** — **长期主义 (Long-Termism)**: Focusing on code quality, security boundaries, and long-term maintainability.
+- **HTTPS Probing**: Per-target intervals (`GET`/`HEAD`) with composable `Degraded` warning rules (`latency_gt`, `status_code`, `body_contains`/`body_missing`, and `bot_challenge` detection for Turnstile, hCaptcha, reCAPTCHA, and AWS WAF) plus custom short status badges.
+- **Container Telemetry**: Lightweight push Shell agent supporting `cgroup v2/v1` containers (Docker, LXC, OpenVZ) with `nohup` fallback on non-`systemd` hosts, reporting real container CPU quotas, working-set memory, and private-node visibility isolation.
+- **Interface & Operations**: Client-side MD3 HCT dynamic wallpaper color engine, EN/ZH i18n, immutable UUID targets with soft delete, paginated D1 history explorer, retention cleanup, and One-Click Cloudflare Deploy + GitHub Actions CI/CD.
 
 ---
 
-## Core Tech Stack
+### Primary Languages
 
-- **Edge & AI**: Cloudflare Workers, D1, Cron Triggers, Model Context Protocol (MCP), OAuth 2.1 / PKCE, WebAuthn
-- **Frontend & UI**: TypeScript, React 19, Vue 3, Vite, Material Design 3 (HCT), Userscripts / Tesseract.js
-- **Native & Systems**: C#, .NET 10, WinUI 3, Win2D, Rust / Warp, Linux & cgroup containers
+`TypeScript` · `C#` · `JavaScript` · `Vue` · `Rust` · `Shell`
 
 ---
 
-<div align="center">
+### Principles
 
-*"Build Carefully. Improve Continuously. Create Long-Term Value."*
+- **`X·Y·Z`** — Multi-dimensional exploration across edge runtimes, protocols, UI, and container telemetry.
+- **`C`** — Minimal, well-bounded, independently deployable systems built for real use cases.
+- **`K`** — Reusable architectural judgment compounded across continuous releases.
+- **`L`** — Reliability, defensive defaults, and long-term maintainability.
 
-</div>
+> *Build carefully. Improve continuously. Create long-term value.*
