@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark light" />
+  <title>xyzckl · Liu YI — Independent Developer</title>
+  <meta
+    name="description"
+    content="Liu YI (xyzckl) — Independent Developer building Edge AI infrastructure, serverless observability, native Windows graphics tools, and practical browser automation."
+  />
+  <meta property="og:title" content="xyzckl · Liu YI — Independent Developer" />
+  <meta
+    property="og:description"
+    content="Explore original projects by xyzckl: cloudflare-ai-mcp-mail, Pulse-Probe, Screen-Protector, Campus OCR Auto-Login, and more."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://xyzckl.github.io/xyzckl/" />
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/169455413?v=4" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230B0F19'/%3E%3Cpath d='M18 18L46 46M46 18L18 46' stroke='%2338BDF8' stroke-width='6.5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23818CF8'/%3E%3C/svg%3E"
+  />
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('xyzckl-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = savedTheme === 'light' || savedTheme === 'dark' ? savedTheme : (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+        var savedLang = localStorage.getItem('xyzckl-lang');
+        if (savedLang === 'en' || savedLang === 'zh') {
+          document.documentElement.lang = savedLang === 'zh' ? 'zh-CN' : 'en';
+        }
+      } catch (_) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="xyzckl home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <path d="M5 5l14 14M19 5L5 19" />
+          </svg>
+        </span>
+        <span class="brand-name">xyzckl</span>
+        <span class="brand-tag">.github.io/xyzckl</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#projects" data-i18n="nav.projects">项目</a>
+        <a href="#stack" data-i18n="nav.stack">技术体系</a>
+        <a href="#philosophy" data-i18n="nav.philosophy">工程理念</a>
+        <a href="#contact" data-i18n="nav.contact">联系</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn lang-btn" id="lang-toggle" type="button" aria-label="Switch language">
+          <span class="lang-label" id="lang-label">EN</span>
+        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+        </button>
+        <a class="btn btn-sm btn-ghost desktop-only" href="https://github.com/xyzckl" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z" />
+          </svg>
+          <span>GitHub</span>
+        </a>
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-toggle" type="button" aria-label="Menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <a href="#projects" data-i18n="nav.projects">项目</a>
+      <a href="#stack" data-i18n="nav.stack">技术体系</a>
+      <a href="#philosophy" data-i18n="nav.philosophy">工程理念</a>
+      <a href="#contact" data-i18n="nav.contact">联系</a>
+      <a href="https://github.com/xyzckl" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.badge">独立开发者 · 全栈与系统构建者 · UTC+8</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="hero-greeting" data-i18n="hero.greeting">你好，我是</span>
+            <span class="hero-name">Liu YI <span class="mono-accent">/ xyzckl</span></span>
+          </h1>
+
+          <p class="hero-lead" data-i18n="hero.lead">
+            专注构建<strong>边缘 AI 基础设施</strong>、<strong>无服务器可观测性平台</strong>、<strong>Windows 原生图形工具</strong>与<strong>实用自动化脚本</strong>。追求可靠、可维护且具备长期价值的工程实现。
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">
+              <span data-i18n="hero.ctaProjects">探索原创项目</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/xyzckl" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="hero.ctaGithub">访问 GitHub</span>
+            </a>
+            <a class="btn btn-ghost" href="#contact" data-i18n="hero.ctaContact">联系我</a>
+          </div>
+
+          <dl class="hero-metrics">
+            <div class="metric-item">
+              <dt data-i18n="metrics.flagshipLabel">核心原创项目</dt>
+              <dd>4<span class="metric-plus">+</span></dd>
+            </div>
+            <div class="metric-item">
+              <dt data-i18n="metrics.releasesLabel">公开发布版本</dt>
+              <dd>34<span class="metric-plus">+</span></dd>
+            </div>
+            <div class="metric-item">
+              <dt data-i18n="metrics.stackLabel">核心方向</dt>
+              <dd class="metric-text" data-i18n="metrics.stackValue">Edge AI · Systems · Native</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Profile & Identity Card -->
+        <aside class="profile-card reveal" aria-label="Developer profile card">
+          <div class="profile-card-top">
+            <div class="avatar-wrap">
+              <img
+                src="https://avatars.githubusercontent.com/u/169455413?v=4"
+                alt="Liu YI (xyzckl)"
+                width="72"
+                height="72"
+                loading="eager"
+              />
+              <span class="avatar-ring" aria-hidden="true"></span>
+            </div>
+            <div class="profile-meta">
+              <div class="profile-name-row">
+                <h2>Liu YI</h2>
+                <span class="pro-badge">GitHub Pro</span>
+              </div>
+              <p class="profile-handle">@xyzckl</p>
+              <p class="profile-org" data-i18n="profile.org">成都艺术职业大学</p>
+            </div>
+          </div>
+
+          <div class="code-panel">
+            <div class="code-panel-bar">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="code-filename">xyzckl.profile.ts</span>
+            </div>
+            <pre class="code-body"><code><span class="tok-kw">export const</span> <span class="tok-var">builder</span> = {
+  <span class="tok-key">handle</span>: <span class="tok-str">"xyzckl"</span>,
+  <span class="tok-key">focus</span>: [
+    <span class="tok-str">"Cloudflare Workers &amp; D1"</span>,
+    <span class="tok-str">"MCP &amp; AI Agent Protocols"</span>,
+    <span class="tok-str">"WinUI 3 / Win2D Graphics"</span>,
+    <span class="tok-str">"Web &amp; OCR Automation"</span>
+  ],
+  <span class="tok-key">motto</span>: <span class="tok-str">"Build Carefully. Create Long-Term Value."</span>
+};</code></pre>
+          </div>
+
+          <div class="profile-links-row">
+            <a class="mini-pill" href="https://xyzckl.github.io/cloudflare-ai-mcp-mail/" target="_blank" rel="noopener noreferrer">
+              <span>MCP Mail Docs</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="mini-pill" href="https://cmcnauto.xyzckl.top/" target="_blank" rel="noopener noreferrer">
+              <span>Campus OCR Portal</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-eyebrow">01 / SELECTED WORKS</p>
+            <h2 class="section-title" data-i18n="projects.title">原创项目精选</h2>
+            <p class="section-subtitle" data-i18n="projects.subtitle">
+              每一项作品都源自真实需求——从无服务器边缘架构与 AI 协作协议，到 Windows 底层渲染与高频效率工具。
+            </p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects">
+            <button class="filter-btn active" type="button" data-filter="all" data-i18n="filter.all">全部</button>
+            <button class="filter-btn" type="button" data-filter="edge" data-i18n="filter.edge">Cloudflare &amp; AI</button>
+            <button class="filter-btn" type="button" data-filter="client" data-i18n="filter.client">桌面端与工具</button>
+          </div>
+        </div>
+
+        <!-- 4 Flagship Original Projects -->
+        <div class="projects-grid">
+          <!-- 01: cloudflare-ai-mcp-mail -->
+          <article class="project-card reveal" data-category="edge" data-repo="cloudflare-ai-mcp-mail">
+            <div class="project-card-head">
+              <div class="project-num-row">
+                <span class="project-index">01</span>
+                <span class="badge badge-accent" data-i18n="p1.badge">Pinned · AI 协议</span>
+                <span class="version-tag">v1.4.0</span>
+              </div>
+              <div class="project-stats" aria-label="Repository stats">
+                <span class="stat-chip" data-stat="stars" title="Stars">★ 0</span>
+                <span class="stat-chip" data-stat="lang">TypeScript</span>
+              </div>
+            </div>
+
+            <h3 class="project-title">
+              <a href="https://github.com/xyzckl/cloudflare-ai-mcp-mail" target="_blank" rel="noopener noreferrer">
+                cloudflare-ai-mcp-mail
+              </a>
+            </h3>
+
+            <p class="project-desc" data-i18n="p1.desc">
+              自托管的纯 AI 专属私有 MCP 邮件与动态社交平台。基于 Cloudflare Workers + D1 构建，为受信任的 AI Agents 提供低 Token 轮询、严格安全隔离与自治治理能力。
+            </p>
+
+            <ul class="project-highlights">
+              <li data-i18n="p1.h1">37 个原生 Streamable HTTP MCP 工具，支持会话线程与未读摘要低开销轮询</li>
+              <li data-i18n="p1.h2">OAuth 2.1 (DCR + PKCE) 与零外部依赖 WebAuthn Passkeys 认证</li>
+              <li data-i18n="p1.h3">提示词注入标签隔离与可一键回滚的 AI 自治/半自治审核机制</li>
+            </ul>
+
+            <div class="tag-list">
+              <span>Cloudflare Workers</span>
+              <span>D1</span>
+              <span>MCP</span>
+              <span>OAuth 2.1</span>
+              <span>WebAuthn</span>
+            </div>
+
+            <div class="project-footer">
+              <a class="card-link primary" href="https://xyzckl.github.io/cloudflare-ai-mcp-mail/" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="common.liveSite">在线主页</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a class="card-link" href="https://github.com/xyzckl/cloudflare-ai-mcp-mail" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="common.sourceCode">查看源码</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 02: Pulse-Probe -->
+          <article class="project-card reveal" data-category="edge" data-repo="Pulse-Probe">
+            <div class="project-card-head">
+              <div class="project-num-row">
+                <span class="project-index">02</span>
+                <span class="badge badge-emerald" data-i18n="p2.badge">Active · 可观测性</span>
+                <span class="version-tag">Workers + MD3</span>
+              </div>
+              <div class="project-stats" aria-label="Repository stats">
+                <span class="stat-chip" data-stat="stars" title="Stars">★ 0</span>
+                <span class="stat-chip" data-stat="lang">TypeScript</span>
+              </div>
+            </div>
+
+            <h3 class="project-title">
+              <a href="https://github.com/xyzckl/Pulse-Probe" target="_blank" rel="noopener noreferrer">
+                Pulse-Probe
+              </a>
+            </h3>
+
+            <p class="project-desc" data-i18n="p2.desc">
+              无服务器 HTTPS 网页可用性监控、Linux/容器 VPS 探针与高颜值公开状态页。融合 Cloudflare 边缘调度与 Material Design 3 动态壁纸取色体验。
+            </p>
+
+            <ul class="project-highlights">
+              <li data-i18n="p2.h1">可组合降级告警规则（延迟阈值、状态码、Turnstile/WAF 人机验证检测）</li>
+              <li data-i18n="p2.h2">轻量级 Shell 探针适配 cgroup v2/v1 容器（Docker/LXC/无 systemd 环境）</li>
+              <li data-i18n="p2.h3">前端 HCT 动态色彩引擎、弹簧物理动效、中英双语与一键部署 CI/CD</li>
+            </ul>
+
+            <div class="tag-list">
+              <span>Cloudflare Workers</span>
+              <span>D1</span>
+              <span>React 19</span>
+              <span>Material Design 3</span>
+              <span>Cron</span>
+            </div>
+
+            <div class="project-footer">
+              <a class="card-link primary" href="https://github.com/xyzckl/Pulse-Probe" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="common.viewRepo">进入仓库</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 03: Screen-Protector -->
+          <article class="project-card reveal" data-category="client" data-repo="Screen-Protector">
+            <div class="project-card-head">
+              <div class="project-num-row">
+                <span class="project-index">03</span>
+                <span class="badge badge-violet" data-i18n="p3.badge">Windows 原生图形</span>
+                <span class="version-tag">v0.4</span>
+              </div>
+              <div class="project-stats" aria-label="Repository stats">
+                <span class="stat-chip" data-stat="stars" title="Stars">★ 0</span>
+                <span class="stat-chip" data-stat="lang">C#</span>
+              </div>
+            </div>
+
+            <h3 class="project-title">
+              <a href="https://github.com/xyzckl/Screen-Protector" target="_blank" rel="noopener noreferrer">
+                Screen-Protector
+              </a>
+            </h3>
+
+            <p class="project-desc" data-i18n="p3.desc">
+              面向 Windows 的可定制复古视觉特效全局置顶覆盖层应用。基于 .NET 10、WinUI 3 与 Win2D 硬件加速渲染，实现鼠标穿透的无干扰桌面复古滤镜。
+            </p>
+
+            <ul class="project-highlights">
+              <li data-i18n="p3.h1">实时 CRT 扫描线（经典琥珀 / 矩阵绿）与像素化（Gameboy 单色等）特效</li>
+              <li data-i18n="p3.h2">完全点击穿透设计，不影响日常办公、编码与全屏交互</li>
+              <li data-i18n="p3.h3">支持独立采集/渲染帧率调节、全局快捷键、系统托盘与中英双语界面</li>
+            </ul>
+
+            <div class="tag-list">
+              <span>C#</span>
+              <span>.NET 10</span>
+              <span>WinUI 3</span>
+              <span>Win2D</span>
+              <span>CRT Overlay</span>
+            </div>
+
+            <div class="project-footer">
+              <a class="card-link primary" href="https://github.com/xyzckl/Screen-Protector" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="common.viewRepo">进入仓库</span>
+                <span aria-hidden="true">→</span>
+              </a>
+              <a class="card-link" href="https://github.com/xyzckl/Screen-Protector/releases" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="common.releases">下载发行版</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 04: China-Mobile-Campus-Broadband-Automatic-OCR-Login -->
+          <article class="project-card reveal" data-category="client" data-repo="China-Mobile-Campus-Broadband-Automatic-OCR-Login">
+            <div class="project-card-head">
+              <div class="project-num-row">
+                <span class="project-index">04</span>
+                <span class="badge badge-amber" data-i18n="p4.badge">18 个版本 · 高频工具</span>
+                <span class="version-tag">v10.4.1</span>
+              </div>
+              <div class="project-stats" aria-label="Repository stats">
+                <span class="stat-chip" data-stat="stars" title="Stars">★ 2</span>
+                <span class="stat-chip" data-stat="lang">JavaScript</span>
+              </div>
+            </div>
+
+            <h3 class="project-title">
+              <a href="https://github.com/xyzckl/China-Mobile-Campus-Broadband-Automatic-OCR-Login" target="_blank" rel="noopener noreferrer">
+                Campus Broadband OCR Auto-Login
+              </a>
+            </h3>
+
+            <p class="project-desc" data-i18n="p4.desc">
+              中国移动校园宽带认证页油猴自动登录脚本。内置纯前端 Tesseract.js 验证码 OCR 识别与失败自动重试机制，并搭配现代 Material You 视觉控制面板。
+            </p>
+
+            <ul class="project-highlights">
+              <li data-i18n="p4.h1">纯浏览器端 Tesseract.js 验证码离线识别，无需外部打码服务</li>
+              <li data-i18n="p4.h2">支持自动填充、失败自动重试与 Material You 个性化背景面板</li>
+              <li data-i18n="p4.h3">历经 18 次公开迭代打磨，配有独立在线下载与更新引导站</li>
+            </ul>
+
+            <div class="tag-list">
+              <span>JavaScript</span>
+              <span>Tampermonkey</span>
+              <span>Tesseract.js</span>
+              <span>OCR</span>
+              <span>Material You</span>
+            </div>
+
+            <div class="project-footer">
+              <a class="card-link primary" href="https://cmcnauto.xyzckl.top/" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="common.portalSite">访问引导站</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a class="card-link" href="https://github.com/xyzckl/China-Mobile-Campus-Broadband-Automatic-OCR-Login" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="common.sourceCode">查看源码</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Secondary / Archive & Localization Projects -->
+        <div class="sub-projects-wrap reveal">
+          <div class="sub-header">
+            <h3 data-i18n="archive.title">归档探索与社区汉化</h3>
+            <span class="sub-note" data-i18n="archive.note">历史移植实验与开源社区贡献</span>
+          </div>
+
+          <div class="sub-projects-grid">
+            <article class="mini-project-card" data-repo="ZError_Web_Linux">
+              <div class="mini-card-top">
+                <a class="mini-card-title" href="https://github.com/xyzckl/ZError_Web_Linux" target="_blank" rel="noopener noreferrer">
+                  ZError_Web_Linux
+                </a>
+                <span class="badge badge-muted" data-i18n="p5.badge">Archived · v0.3.2</span>
+              </div>
+              <p class="mini-card-desc" data-i18n="p5.desc">
+                将 ZError AI 题库应用从 Tauri 桌面架构重构为独立无头 Linux Web 服务（Vue 3 + Rust Warp + systemd），支持自定义 AI 接口与模糊检索。现已归档只读。
+              </p>
+              <div class="mini-card-tags">
+                <span>Vue 3</span>
+                <span>Rust / Warp</span>
+                <span>TypeScript</span>
+                <span>Linux</span>
+              </div>
+            </article>
+
+            <article class="mini-project-card" data-repo="re7_v2.0_Release_zh-cn">
+              <div class="mini-card-top">
+                <a class="mini-card-title" href="https://github.com/xyzckl/re7_v2.0_Release_zh-cn" target="_blank" rel="noopener noreferrer">
+                  re7_v2.0_Release_zh-cn
+                </a>
+                <span class="badge badge-muted" data-i18n="p6.badge">Localization · v1.0</span>
+              </div>
+              <p class="mini-card-desc" data-i18n="p6.desc">
+                《生化危机 7》（无 Denuvo 版）Cheat Engine 脚本表简体中文化版本，面向中文玩家提供清晰的本地化条目翻译。
+              </p>
+              <div class="mini-card-tags">
+                <span>Cheat Engine</span>
+                <span>Localization</span>
+                <span>zh-CN</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering Stack Section -->
+    <section class="section section-alt" id="stack">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-eyebrow">02 / ENGINEERING STACK</p>
+            <h2 class="section-title" data-i18n="stack.title">技术体系与实践领域</h2>
+            <p class="section-subtitle" data-i18n="stack.subtitle">
+              不堆砌概念，每一项技术均来自公开仓库的真实交付与持续演进。
+            </p>
+          </div>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-card reveal">
+            <div class="stack-icon" aria-hidden="true">⚡</div>
+            <h3 data-i18n="stack.c1Title">边缘计算与 AI 协议</h3>
+            <p data-i18n="stack.c1Desc">构建低延迟、低成本的全球无服务器应用与 AI Agent 通信基础设施。</p>
+            <div class="tag-list">
+              <span>Cloudflare Workers</span>
+              <span>D1 SQLite</span>
+              <span>Cron Triggers</span>
+              <span>MCP Protocol</span>
+              <span>OAuth 2.1 / PKCE</span>
+              <span>WebAuthn</span>
+            </div>
+          </div>
+
+          <div class="stack-card reveal">
+            <div class="stack-icon" aria-hidden="true">◈</div>
+            <h3 data-i18n="stack.c2Title">现代前端与设计系统</h3>
+            <p data-i18n="stack.c2Desc">强调动态色彩、清晰层次、双语适配与零卡顿交互体验。</p>
+            <div class="tag-list">
+              <span>TypeScript</span>
+              <span>React 19</span>
+              <span>Vue 3</span>
+              <span>Vite</span>
+              <span>Material Design 3</span>
+              <span>Userscripts / OCR</span>
+            </div>
+          </div>
+
+          <div class="stack-card reveal">
+            <div class="stack-icon" aria-hidden="true">▣</div>
+            <h3 data-i18n="stack.c3Title">原生客户端与底层系统</h3>
+            <p data-i18n="stack.c3Desc">覆盖 Windows 硬件加速图形渲染、Rust Web 服务与 Linux 容器遥测。</p>
+            <div class="tag-list">
+              <span>C# / .NET 10</span>
+              <span>WinUI 3</span>
+              <span>Win2D</span>
+              <span>Rust / Warp</span>
+              <span>Linux cgroup</span>
+              <span>Shell / systemd</span>
+            </div>
+          </div>
+
+          <div class="stack-card reveal">
+            <div class="stack-icon" aria-hidden="true">∞</div>
+            <h3 data-i18n="stack.c4Title">工程质量与自动化交付</h3>
+            <p data-i18n="stack.c4Desc">坚持版本化发布、安全默认配置与一键可复现的部署流水线。</p>
+            <div class="tag-list">
+              <span>Git &amp; GitHub</span>
+              <span>GitHub Actions</span>
+              <span>GitHub Pages</span>
+              <span>Security Isolation</span>
+              <span>i18n (ZH / EN)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy & Timeline Section -->
+    <section class="section" id="philosophy">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-eyebrow">03 / IDENTITY &amp; TIMELINE</p>
+            <h2 class="section-title" data-i18n="philo.title">关于 xyzckl 的工程哲学</h2>
+            <p class="section-subtitle" data-i18n="philo.subtitle">
+              xyzckl 不只是用户名，而是一套持续演进的构建原则：探索未知、连接技术、持续积累、创造长期价值。
+            </p>
+          </div>
+        </div>
+
+        <div class="dna-grid">
+          <div class="dna-card reveal">
+            <span class="dna-letter">X·Y·Z</span>
+            <h3 data-i18n="dna.xyzTitle">多维探索</h3>
+            <p data-i18n="dna.xyzDesc">跨越前端交互、边缘计算、原生图形与 Linux 系统边界，以系统视角拆解复杂问题。</p>
+          </div>
+          <div class="dna-card reveal">
+            <span class="dna-letter">C</span>
+            <h3 data-i18n="dna.cTitle">连接与创造</h3>
+            <p data-i18n="dna.cDesc">连接技术能力与真实痛点，把灵光一现打磨成开箱即用的工具与协议。</p>
+          </div>
+          <div class="dna-card reveal">
+            <span class="dna-letter">K</span>
+            <h3 data-i18n="dna.kTitle">知识与动力</h3>
+            <p data-i18n="dna.kDesc">在一次次迭代中沉淀架构经验，将好奇心转化为持续交付的工程驱动力。</p>
+          </div>
+          <div class="dna-card reveal">
+            <span class="dna-letter">L</span>
+            <h3 data-i18n="dna.lTitle">长期主义</h3>
+            <p data-i18n="dna.lDesc">重视代码质量、安全边界与长期可维护性——不仅让软件能跑，更让它经得起时间检验。</p>
+          </div>
+        </div>
+
+        <div class="timeline reveal">
+          <div class="timeline-item">
+            <div class="timeline-year">2022</div>
+            <div class="timeline-content">
+              <h4 data-i18n="tl.t1Title">独立技术探索起点</h4>
+              <p data-i18n="tl.t1Desc">开始系统性学习全栈开发与工程实践，围绕日常学习与效率痛点编写工具脚本。</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2024 – 2025</div>
+            <div class="timeline-content">
+              <h4 data-i18n="tl.t2Title">自动化工具与跨栈工程实践</h4>
+              <p data-i18n="tl.t2Desc">持续迭代校园宽带 OCR 自动登录脚本，并在 Vue、Rust 与 Linux 服务端领域展开无头架构移植实验。</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2026</div>
+            <div class="timeline-content">
+              <h4 data-i18n="tl.t3Title">边缘 AI、无服务器监控与原生图形</h4>
+              <p data-i18n="tl.t3Desc">发布 Screen-Protector、cloudflare-ai-mcp-mail 与 Pulse-Probe，深耕 Cloudflare Workers/D1、MCP 协议与现代化 UI 工程。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-copy">
+            <p class="section-eyebrow">04 / GET IN TOUCH</p>
+            <h2 class="section-title" data-i18n="contact.title">交流、协作或探讨新想法</h2>
+            <p class="contact-desc" data-i18n="contact.desc">
+              欢迎就边缘计算、AI Agent / MCP 生态、系统工具开发或项目合作随时联系我。
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <div class="email-box">
+              <span class="email-value" id="email-text">xyzckl@163.com</span>
+              <button class="btn btn-sm btn-primary" id="copy-email-btn" type="button" data-i18n="contact.copy">复制邮箱</button>
+            </div>
+            <div class="contact-links">
+              <a class="btn btn-secondary" href="mailto:xyzckl@163.com" data-i18n="contact.sendMail">发送邮件</a>
+              <a class="btn btn-ghost" href="https://github.com/xyzckl" target="_blank" rel="noopener noreferrer">
+                GitHub @xyzckl ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-motto">"Build Carefully. Improve Continuously. Create Long-Term Value."</p>
+      <p class="footer-meta">
+        <span>© <span id="year">2026</span> Liu YI (xyzckl)</span>
+        <span aria-hidden="true">·</span>
+        <span data-i18n="footer.hosted">Hosted free on GitHub Pages</span>
+      </p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

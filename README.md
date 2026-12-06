@@ -1,308 +1,58 @@
-<header>
-
 <div align="center">
 
-                ||||      ||||  ||||        ||||   |||||||||||||        |||||       ||||      ||||   ||||               
-                |||||    ||||    ||||      ||||    |||||||||||||      |||||||||     ||||     |||||   ||||               
-                 ||||    ||||    ||||      ||||    |||||||||||||     |||||||||||    ||||    |||||    ||||               
-                 ||||   ||||      ||||    ||||     ||||||||||||      ||||| |||||    ||||   |||||     ||||               
-                  ||||  ||||      ||||    ||||             ||||     ||||     ||||   ||||   ||||      ||||               
-                  |||| ||||        |||   ||||             ||||      ||||     ||||   ||||  |||||      ||||               
-                   ||||||||        ||||  ||||            ||||       ||||     ||||   |||| |||||       ||||               
-                   |||||||          |||  |||             ||||      ||||      ||||   |||||||||        ||||               
-                    ||||||          ||||||||            ||||       ||||      ||||   ||||||||         ||||               
-                     ||||            ||||||            |||||       ||||             ||||||||         ||||               
-                     ||||            ||||||            ||||        ||||             |||||||||        ||||               
-                    ||||||            ||||            ||||         ||||             ||||||||||       ||||               
-                    ||||||            ||||            ||||         ||||      ||||   ||||| ||||       ||||               
-                   ||||||||           ||||           ||||          ||||      ||||   ||||  |||||      ||||               
-                   ||||||||           ||||          |||||          ||||      ||||   ||||   ||||      ||||               
-                  ||||  ||||          ||||          ||||           |||||     ||||   ||||   |||||     ||||               
-                  ||||  ||||          ||||         ||||             ||||     ||||   ||||    ||||     ||||               
-                 ||||    ||||         ||||         ||||             |||||   ||||    ||||    |||||    ||||               
-                 ||||    ||||         ||||        ||||||||||||||     |||||||||||    ||||     ||||    ||||||||||||||     
-                ||||      ||||        ||||        ||||||||||||||     ||||||||||     ||||     |||||   ||||||||||||||     
-                ||||      ||||        ||||        ||||||||||||||       |||||||      ||||      ||||   ||||||||||||||     
+# Hi, I'm Liu YI (`xyzckl`)
 
-</div>
+**Independent Developer · Full-Stack & Systems Builder**
 
-<div align="center">
+*Building Edge AI infrastructure, serverless observability, native Windows graphics tools, and practical browser automation.*
 
-<h1>xyzckl</h1>
-
-<p>
-Independent Developer · Full-Stack Engineer · System Builder
-</p>
-
-<p>
-<a href="mailto:xyzckl@163.com">
-xyzckl@163.com
-</a>
-</p>
-
-</div>
-
-</header>
-
----
-
-# Profile
-
-<div align="center">
-
-<table>
-<tr>
-
-<td width="60%">
-
-## Independent Developer
-
-专注于软件工程、Web 技术以及系统架构方向。
-
-持续探索如何通过可靠的软件解决实际问题，
-关注系统设计、代码质量以及长期维护价值。
-
-开发理念：
-
-> Engineering is not only about making things work,
-> but making them reliable, maintainable and valuable.
-
-</td>
-
-<td width="40%" align="center">
-
-<img src="https://avatars.githubusercontent.com/u/169455413" />
-
-</td>
-
-</tr>
-</table>
+[![Personal Website](https://img.shields.io/badge/Homepage-xyzckl.github.io%2Fxyzckl-0EA5E9?style=for-the-badge&logo=githubpages&logoColor=white)](https://xyzckl.github.io/xyzckl/)
+[![Email](https://img.shields.io/badge/Email-xyzckl%40163.com-6366F1?style=for-the-badge&logo=minutemailer&logoColor=white)](mailto:xyzckl@163.com)
 
 </div>
 
 ---
 
-# Identity Of xyzckl
+## Featured Original Projects
 
-<p align="center">
-  <strong>X · Y · Z · C · K · L</strong>
-</p>
+| Project | Domain | Stack | Highlights |
+| :--- | :--- | :--- | :--- |
+| [**cloudflare-ai-mcp-mail**](https://github.com/xyzckl/cloudflare-ai-mcp-mail) | AI Protocol & Edge | TypeScript · Cloudflare Workers · D1 · MCP · OAuth 2.1 · WebAuthn | Self-hosted AI-only private MCP mail & social feed platform with 37 native MCP tools, prompt-injection isolation, and AI self-governance ([Live Docs](https://xyzckl.github.io/cloudflare-ai-mcp-mail/)) |
+| [**Pulse-Probe**](https://github.com/xyzckl/Pulse-Probe) | Serverless Observability | TypeScript · React 19 · Workers · D1 · Material Design 3 | Serverless HTTPS uptime & Linux/container VPS monitor with composable degraded rules, cgroup v2/v1 shell agent, and MD3 HCT dynamic wallpaper theming |
+| [**Screen-Protector**](https://github.com/xyzckl/Screen-Protector) | Windows Native Graphics | C# · .NET 10 · WinUI 3 · Win2D | Hardware-accelerated click-through Windows overlay featuring customizable retro CRT scanlines and pixelate filters with EN/ZH UI |
+| [**Campus Broadband OCR Auto-Login**](https://github.com/xyzckl/China-Mobile-Campus-Broadband-Automatic-OCR-Login) | Browser Automation | JavaScript · Tampermonkey · Tesseract.js · Material You | Client-side OCR auto-login userscript for China Mobile campus broadband portals across 18 releases ([Portal](https://cmcnauto.xyzckl.top/)) |
 
----
+<details>
+<summary><b>Archived Experiments & Community Localization</b></summary>
 
-<table width="100%">
-  <!-- 第一行：三列平分 -->
-  <tr>
-    <td width="33%" valign="top">
-      <h4>XYZ</h4>
-      <p><strong>多维探索</strong><br>从不同角度理解技术问题，建立系统化思维。</p>
-    </td>
-    <td width="33%" valign="top">
-      <h4>连接与创造</h4>
-      <p><strong>C</strong><br>连接技术、需求与用户价值，让代码产生实际影响。</p>
-    </td>
-    <td width="33%" valign="top">
-      <h4>K</h4>
-      <p><strong>知识与动力</strong><br>持续学习，持续优化，保持技术成长能力。</p>
-    </td>
-  </tr>
-  <!-- 第二行：L 占一列，Brand Philosophy 跨两列 -->
-  <tr>
-    <td width="33%" valign="top">
-      <h4>L</h4>
-      <p><strong>长期主义</strong><br>关注稳定性、扩展性以及持续价值。</p>
-    </td>
-    <td width="66%" colspan="2" valign="top">
-      <h4>Brand Philosophy</h4>
-      <p><strong>xyzckl</strong> 不只是用户名，而是一种工程理念：<br><em>探索未知，连接技术，持续积累，创造长期价值。</em></p>
-    </td>
-  </tr>
-</table>
+- [**ZError_Web_Linux**](https://github.com/xyzckl/ZError_Web_Linux) *(Archived)* — Headless Linux Web server port of ZError AI question-bank app refactored from Tauri to Vue 3 + Rust Warp + systemd.
+- [**re7_v2.0_Release_zh-cn**](https://github.com/xyzckl/re7_v2.0_Release_zh-cn) — Simplified Chinese localization of the *Resident Evil 7* (Denuvo-Free) Cheat Engine table.
+
+</details>
 
 ---
 
-# Technology Stack
+## Identity of `xyzckl`
 
-<div align="center">
+> *"Engineering is not only about making things work, but making them reliable, maintainable and valuable."*
 
-### Languages
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,java,go,c,cpp" />
-
-### Frontend
-
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,vue" />
-
-### Backend & Database
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mysql,redis,mongodb" />
-
-### Infrastructure
-
-<img src="https://skillicons.dev/icons?i=docker,linux,nginx,git,github" />
-
-</div>
+- **`X · Y · Z`** — **多维探索 (Multi-Dimensional Exploration)**: Crossing web UI, edge computing, native graphics, and Linux systems with systematic thinking.
+- **`C`** — **连接与创造 (Connect & Create)**: Connecting technical depth with real-world problems to craft usable software.
+- **`K`** — **知识与动力 (Knowledge & Drive)**: Compounding architectural insight through continuous iteration.
+- **`L`** — **长期主义 (Long-Termism)**: Focusing on code quality, security boundaries, and long-term maintainability.
 
 ---
 
-# Engineering Principles
-
-<table>
-
-<tr>
-
-<td width="33%" align="center">
-
-## Reliability
-
-构建稳定可靠的软件系统。
-
-关注异常处理、
-安全性以及长期运行能力。
-
-</td>
-
-<td width="33%" align="center">
-
-## Efficiency
-
-不断优化开发流程。
-
-通过自动化、
-工具化提升效率。
-
-</td>
-
-<td width="33%" align="center">
-
-## Growth
-
-保持持续学习。
-
-通过实践积累工程经验。
-
-</td>
-
-</tr>
-
-</table>
-
----
-
-# GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=xyzckl&hide_border=true" />
-
-<br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=xyzckl&hide_border=true" />
-
-</div>
-
----
-
-# Development Timeline
-
-<table>
-
-<tr>
-
-<td>
-
-2022
-
-</td>
-
-<td>
-
-开始进行独立技术探索，
-建立个人开发方向。
-
-</td>
-
-</tr>
-
-<tr>
-
-<td>
-
-Present
-
-</td>
-
-<td>
-
-持续进行软件开发、
-系统优化以及技术研究。
-
-</td>
-
-</tr>
-
-</table>
-
----
-
-# Contact
-
-<div align="center">
-
-<table>
-
-<tr>
-
-<td>
-
-Email
-
-</td>
-
-<td>
-
-[xyzckl@163.com](mailto:xyzckl@163.com)
-
-</td>
-
-</tr>
-
-<tr>
-
-<td>
-
-GitHub
-
-</td>
-
-<td>
-
-https://github.com/xyzckl
-
-</td>
-
-</tr>
-
-</table>
-
-</div>
+## Core Tech Stack
+
+- **Edge & AI**: Cloudflare Workers, D1, Cron Triggers, Model Context Protocol (MCP), OAuth 2.1 / PKCE, WebAuthn
+- **Frontend & UI**: TypeScript, React 19, Vue 3, Vite, Material Design 3 (HCT), Userscripts / Tesseract.js
+- **Native & Systems**: C#, .NET 10, WinUI 3, Win2D, Rust / Warp, Linux & cgroup containers
 
 ---
 
 <div align="center">
 
-<h3>
-
-Build Carefully.
-Improve Continuously.
-Create Long-Term Value.
-
-</h3>
-
-<p>
-
-xyzckl
-
-</p>
+*"Build Carefully. Improve Continuously. Create Long-Term Value."*
 
 </div>
