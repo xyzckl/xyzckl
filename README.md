@@ -3,7 +3,7 @@
 Liu YI — Independent Developer.  
 Edge Infrastructure, AI Protocols (MCP) & Serverless Observability.
 
-- Index & Live Telemetry: [xyzckl.github.io/xyzckl](https://xyzckl.github.io/xyzckl/)
+- Index & Live Telemetry: [github.xyzckl.top](https://github.xyzckl.top/)
 
 ---
 
